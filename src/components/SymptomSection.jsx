@@ -60,13 +60,13 @@ export default function SymptomSection() {
           <div className="w-[317px] mx-auto flex-shrink-0">
             <div className="space-y-4">
               <img
-                src="/heart-burn.png"
+                src="/heart-burn.webp"
                 alt="Medical imaging"
                 loading="lazy"
                 className="w-[317px] h-[534px] object-cover rounded-2xl"
               />
               <img
-                src="tilted-image.png"
+                src="tilted-image.webp"
                 alt="Medical imaging"
                 loading="lazy"
                 className="absolute !-mt-[155px] -ml-2 z-10 w-[254px] h-[171px] object-cover rounded-[25px]"

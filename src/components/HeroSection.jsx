@@ -16,15 +16,17 @@ export default function HeroSection() {
 
           <div className="w-full xl:w-[600px] xl:absolute xl:right-0 xl:top-0 flex-shrink-0">
             <img
-              src="/hero-banner-lg.jpg"
+              src="/hero-banner-lg.webp"
               alt="Healthy older adults exercising"
               loading="eager"
+              fetchPriority="high"
               className="hidden xl:flex w-full h-[336px] object-cover"
             />
             <img
-              src="/hero-banner.png"
+              src="/hero-banner.webp"
               alt="Healthy older adults exercising"
               loading="eager"
+              fetchPriority="high"
               className="w-full h-full lg:h-[336px] xl:hidden object-cover"
             />
           </div>

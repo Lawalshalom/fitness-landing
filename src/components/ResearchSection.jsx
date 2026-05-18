@@ -69,7 +69,7 @@ export default function ResearchSection() {
         <div className="flex flex-col-reverse lg:flex-row gap-[25px] items-start">
           <div className="w-[317px] h-[408px] mx-auto flex-shrink-0">
             <img
-              src="/ecg-strip.png"
+              src="/ecg-strip.webp"
               alt="Medical examination"
               loading="lazy"
               className="w-full h-auto object-cover rounded-[25px]"
@@ -118,7 +118,7 @@ export default function ResearchSection() {
           </div>
           <div className="w-[317px] h-[378px] mx-auto flex-shrink-0">
             <img
-              src="/old-couples.png"
+              src="/old-couples.webp"
               alt="Happy healthy couple"
               loading="lazy"
               className="w-full h-full object-cover rounded-[25px]"

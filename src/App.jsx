@@ -1,15 +1,19 @@
+import { lazy, Suspense } from 'react';
 import HeroSection from './components/HeroSection';
-import SymptomSection from './components/SymptomSection';
-import ResearchSection from './components/ResearchSection';
-import FinalHeading from './components/FinalHeading';
+
+const SymptomSection = lazy(() => import('./components/SymptomSection'));
+const ResearchSection = lazy(() => import('./components/ResearchSection'));
+const FinalHeading = lazy(() => import('./components/FinalHeading'));
 
 export default function App() {
   return (
     <div className="w-full bg-gray-50">
       <HeroSection />
-      <SymptomSection />
-      <ResearchSection />
-      <FinalHeading />
+      <Suspense fallback={<div />}>
+        <SymptomSection />
+        <ResearchSection />
+        <FinalHeading />
+      </Suspense>
     </div>
   );
 }
